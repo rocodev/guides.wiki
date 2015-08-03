@@ -1,4 +1,4 @@
-(update: version 10.10 Yosemite in 2015-03-09)
+(update: version 10.10 Yosemite in 2015-08-03)
 
 # Ruby on Rails install on Mac 安裝實務
 
@@ -16,7 +16,7 @@ Mac 系統更新到 10.10 Yosemite
 
 `xcode-select --install` 安裝
 
-`xcode-select --p` => 出現 "/Library/Developer/CommandLineTools" 這種路徑就完成
+`xcode-select -p` => 出現 "/Library/Developer/CommandLineTools" 這種路徑就完成
 
 ### 安裝 Homebrew 
   
