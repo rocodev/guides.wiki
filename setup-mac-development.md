@@ -70,7 +70,7 @@ $ mysqladmin -u root password '123456'
 ### 安裝 Rails 
 
 ```
-$ gem install rails –no-document
+$ gem install rails –-no-ri
 ```
 
 後面的參數是不下載文件，可以省很多安裝時間
