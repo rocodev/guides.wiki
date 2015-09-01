@@ -42,8 +42,19 @@ Sublime Text2 設定, Settings Default =>
 
 `Ctrl` + `Cmd` + `k` 自動對 Ruby 縮排 
 
+### 自動顯示 git diff 
 
-## Solarized 佈景
+* [GitGutter](https://github.com/jisaacks/GitGutter)
+
+### html.erb 快速鍵
+
+* [ERB-Sublime-Snippets](https://github.com/matthewrobertson/ERB-Sublime-Snippets)
+
+或是 sdlong 修改版的
+
+* [ERB-Sublime-Snippets](https://github.com/sdlong/ERB-Sublime-Snippets)
+
+### Solarized 佈景
 
 `Cmd` + `Shift` + `p` -> `Install ...`
 
