@@ -59,3 +59,7 @@ Sublime Text2 設定, Settings Default =>
 `Cmd` + `Shift` + `p` -> `Install ...`
 
 選擇 Solarized Theme 佈景安裝。再透過 `Preferences` -> `Color Scheme`，換成 Solarize 布景
+
+### 在終端機上直接呼叫 Sublime 開指定的檔案 / 資料夾
+
+* [連結](http://sdlong.logdown.com/posts/175877)
