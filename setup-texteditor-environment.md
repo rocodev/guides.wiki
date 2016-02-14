@@ -62,4 +62,5 @@ Sublime Text2 設定, Settings Default =>
 
 ### 在終端機上直接呼叫 Sublime 開指定的檔案 / 資料夾
 
-* [連結](http://sdlong.logdown.com/posts/175877)
+* [sublime 2](http://sdlong.logdown.com/posts/175877)
+* [sublime 3](https://www.sublimetext.com/docs/3/osx_command_line.html)
