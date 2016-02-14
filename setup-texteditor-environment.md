@@ -65,7 +65,9 @@ Sublime Text2 設定, Settings Default =>
 ### 在終端機上直接呼叫 Sublime 開指定的檔案 / 資料夾
 
 * [sublime 2](http://sdlong.logdown.com/posts/175877)
+
 指令: `sudo ln -s "/Applications/Sublime\ Text\ 2.app/Contents/SharedSupport/bin/subl" /bin/subl`
 
 * [sublime 3](https://www.sublimetext.com/docs/3/osx_command_line.html)
+
 指令: `sudo ln -s "/Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl" /bin/subl`
