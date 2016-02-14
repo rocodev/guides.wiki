@@ -18,7 +18,7 @@
 
 #### Tab size
 
-Sublime Text2 設定, Settings Default => 
+Sublime Text 設定, Settings - User => 
 
 ```
 {
