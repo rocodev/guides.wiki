@@ -1,8 +1,10 @@
 ## 設置編輯器
 
-### Sublime Text2 
+### Sublime Text
 
-下載位址：<http://www.sublimetext.com/2>
+下載位址：<http://www.sublimetext.com/>
+
+2 或 3 都可以
 
 #### 安裝 Package Control
 
