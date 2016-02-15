@@ -51,7 +51,7 @@ ZSH_THEME="agnoster"
 
 #### 替換掉 agnoster 的 theme source code
 
-修改 /Users/xdite/.oh-my-zsh/themes/agnoster.zsh-theme 換成以下內容
+修改 ~/.oh-my-zsh/themes/agnoster.zsh-theme 換成以下內容
 
 <https://gist.github.com/agnoster/3712874/raw/c3107c06c04fb42b0ca27b0a81b15854819969c6/agnoster.zsh-theme>
 
