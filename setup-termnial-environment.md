@@ -18,7 +18,7 @@ Mac 本身自帶 zsh，所以只要 `chsh -s /bin/zsh`即可
 #### 修改 theme
 
 ```
-#ZSH_THEME="steeef"
+#ZSH_THEME="robbyrussell"
 ZSH_THEME="agnoster"
 ```
 
