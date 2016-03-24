@@ -87,3 +87,5 @@ Sublime Text 設定, Settings - User =>
 用 zsh: (底下是一整行的指令，只是被網頁斷行)
 
 - `echo "alias subl="\"/Applications/Sublime\\ Text.app/Contents/SharedSupport/bin/subl\""" >> ~/.bashrc`
+
+然後重開終端機即可使用
