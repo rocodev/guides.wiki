@@ -66,14 +66,18 @@ Sublime Text 設定, Settings - User =>
 
 指令: 
 
-- (用 bash) `echo "alias subl="\"/Applications/Sublime\\ Text\\ 2 .app/Contents/SharedSupport/bin/subl\""" >> ~/.bashrc` 
-- (用 zsh ) `echo "alias subl="\"/Applications/Sublime\\ Text\\ 2.app/Contents/SharedSupport/bin/subl\""" >> ~/.zshrc`
+(用 bash) 
+`echo "alias subl="\"/Applications/Sublime\\ Text\\ 2 .app/Contents/SharedSupport/bin/subl\""" >> ~/.bashrc` 
+
+(用 zsh ) 
+`echo "alias subl="\"/Applications/Sublime\\ Text\\ 2.app/Contents/SharedSupport/bin/subl\""" >> ~/.zshrc`
 
 * [sublime 3](https://www.sublimetext.com/docs/3/osx_command_line.html)
 
 指令: 
 
-- (用 bash) 
+(用 bash)
 `echo "alias subl="\"/Applications/Sublime\\ Text.app/Contents/SharedSupport/bin/subl\""" >> ~/.bashrc`
-- (用 zsh ) 
+
+(用 zsh ) 
 `echo "alias subl="\"/Applications/Sublime\\ Text.app/Contents/SharedSupport/bin/subl\""" >> ~/.bashrc`
