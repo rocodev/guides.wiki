@@ -70,11 +70,11 @@ Sublime Text 設定, Settings - User =>
 
 用 bash: (底下是一整行的指令，只是被網頁斷行)
 
-`echo "alias subl="\"/Applications/Sublime\\ Text\\ 2 .app/Contents/SharedSupport/bin/subl\""" >> ~/.bashrc` 
+- `echo "alias subl="\"/Applications/Sublime\\ Text\\ 2 .app/Contents/SharedSupport/bin/subl\""" >> ~/.bashrc` 
 
 用 zsh: (底下是一整行的指令，只是被網頁斷行)
 
-`echo "alias subl="\"/Applications/Sublime\\ Text\\ 2.app/Contents/SharedSupport/bin/subl\""" >> ~/.zshrc`
+- `echo "alias subl="\"/Applications/Sublime\\ Text\\ 2.app/Contents/SharedSupport/bin/subl\""" >> ~/.zshrc`
 
 * [sublime 3](https://www.sublimetext.com/docs/3/osx_command_line.html)
 
@@ -82,8 +82,8 @@ Sublime Text 設定, Settings - User =>
 
 用 bash: (底下是一整行的指令，只是被網頁斷行)
 
-`echo "alias subl="\"/Applications/Sublime\\ Text.app/Contents/SharedSupport/bin/subl\""" >> ~/.bashrc`
+- `echo "alias subl="\"/Applications/Sublime\\ Text.app/Contents/SharedSupport/bin/subl\""" >> ~/.bashrc`
 
 用 zsh: (底下是一整行的指令，只是被網頁斷行)
 
-`echo "alias subl="\"/Applications/Sublime\\ Text.app/Contents/SharedSupport/bin/subl\""" >> ~/.bashrc`
+- `echo "alias subl="\"/Applications/Sublime\\ Text.app/Contents/SharedSupport/bin/subl\""" >> ~/.bashrc`
