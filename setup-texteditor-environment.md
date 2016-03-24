@@ -73,5 +73,7 @@ Sublime Text 設定, Settings - User =>
 
 指令: 
 
-- (用 bash) `echo "alias subl="\"/Applications/Sublime\\ Text.app/Contents/SharedSupport/bin/subl\""" >> ~/.bashrc`
-- (用 zsh ) `echo "alias subl="\"/Applications/Sublime\\ Text.app/Contents/SharedSupport/bin/subl\""" >> ~/.bashrc`
+- (用 bash) 
+`echo "alias subl="\"/Applications/Sublime\\ Text.app/Contents/SharedSupport/bin/subl\""" >> ~/.bashrc`
+- (用 zsh ) 
+`echo "alias subl="\"/Applications/Sublime\\ Text.app/Contents/SharedSupport/bin/subl\""" >> ~/.bashrc`
