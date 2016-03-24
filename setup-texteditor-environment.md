@@ -24,6 +24,7 @@ Sublime Text 設定, Settings - User =>
 {
   "ensure_newline_at_eof_on_save": true,
   "tab_size": 2,
+  "show_full_path": true,
   "translate_tabs_to_spaces": true,
   "trim_trailing_white_space_on_save": true
 }
@@ -33,6 +34,7 @@ Sublime Text 設定, Settings - User =>
 * 自動把 tab 轉成 2 個半型空白
 * 自動砍掉多餘的行尾空白 (trailing space)
 * 自動在檔案最後一行加上換行
+* 顯示完整路徑名稱
 
 ## 必裝 Submlime Text2 套件
 
