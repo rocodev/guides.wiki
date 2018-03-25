@@ -51,7 +51,7 @@ source /home/apps/.rvm/scripts/rvm
 
 ### Install libcurl4-openssl-dev for passenger
 
-`sudo aptitude install libcurl4-openssl-dev`
+`sudo apt-get install libcurl4-openssl-dev`
 
 ### Install XML parser
 
